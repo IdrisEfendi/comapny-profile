@@ -1,0 +1,17 @@
+Options -Indexes
+
+<FilesMatch "\.(php|php[0-9]?|phtml|phar|cgi|pl|py|sh)$">
+    Require all denied
+</FilesMatch>
+
+<FilesMatch "\.(php|php[0-9]?|phtml|phar|cgi|pl|py|sh)$">
+    ForceType text/plain
+</FilesMatch>
+
+<IfModule mod_php.c>
+    php_flag engine off
+</IfModule>
+
+<IfModule mod_php8.c>
+    php_flag engine off
+</IfModule>

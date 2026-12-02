@@ -1,0 +1,12 @@
+User-agent: *
+
+Allow: /
+Disallow: /admin
+Disallow: /application/*
+Disallow: /cgi-bin/*
+Disallow: /packages/*
+Disallow: /storage/*
+Disallow: /system/*
+Disallow: /vendor/*
+
+Sitemap: https://bprkarawangjabar.com/sitemap.xml

@@ -1,0 +1,9 @@
+/.env
+/node_modules/
+/storage/cache/*
+/storage/logs/*
+/storage/sessions/*
+/storage/views/*
+!/storage/cache/.gitignore
+!/storage/logs/.gitignore
+!/storage/sessions/.gitignore
